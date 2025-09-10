@@ -1,0 +1,263 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\work\\BoidsProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\strategy\\absbasestrateg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\strategy\\absbasestrateg.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\resources\\boidunlitshader.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\boidunlitshader.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|d:\\work\\boidsproject\\assets\\scripts\\strategy\\dotsstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\strategy\\dotsstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\boid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boid.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\strategy\\absstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\strategy\\absstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\boidsimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boidsimulator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\boidcameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boidcameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\strategy\\computeshaderstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\strategy\\computeshaderstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\strategy\\defaultstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\strategy\\defaultstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\strategy\\seqdotsstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\strategy\\seqdotsstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\boiddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boiddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\boidscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\boidscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\resources\\boidcomputeshader.compute||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\resources\\boidcomputeshader.compute||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\performancedisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\performancedisplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|D:\\work\\BoidsProject\\assets\\scripts\\simplestopwatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE5D6540-3F56-0691-CB95-3E041424B13B}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\simplestopwatch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BoidUnlitShader.shader",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Resources\\BoidUnlitShader.shader",
+              "RelativeDocumentMoniker": "Assets\\Resources\\BoidUnlitShader.shader",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Resources\\BoidUnlitShader.shader",
+              "RelativeToolTip": "Assets\\Resources\\BoidUnlitShader.shader",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-09-09T09:38:20.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AbsBaseStrateg.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\AbsBaseStrateg.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Strategy\\AbsBaseStrateg.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\AbsBaseStrateg.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Strategy\\AbsBaseStrateg.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:56:07.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PerformanceDisplay.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\PerformanceDisplay.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PerformanceDisplay.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\PerformanceDisplay.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PerformanceDisplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:55:38.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SimpleStopwatch.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\SimpleStopwatch.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\SimpleStopwatch.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\SimpleStopwatch.cs",
+              "RelativeToolTip": "Assets\\Scripts\\SimpleStopwatch.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T07:54:22.81Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Boid.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\Boid.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Boid.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\Boid.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Boid.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T06:35:57.199Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ComputeShaderStrategy.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\ComputeShaderStrategy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Strategy\\ComputeShaderStrategy.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\ComputeShaderStrategy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Strategy\\ComputeShaderStrategy.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T03:34:37.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BoidComputeShader.compute",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Resources\\BoidComputeShader.compute",
+              "RelativeDocumentMoniker": "Assets\\Resources\\BoidComputeShader.compute",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Resources\\BoidComputeShader.compute",
+              "RelativeToolTip": "Assets\\Resources\\BoidComputeShader.compute",
+              "ViewState": "AgIAAL0AAAAAAAAAAAAAAIcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2025-09-09T02:42:12.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DotsStrategy.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\DotsStrategy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Strategy\\DotsStrategy.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\DotsStrategy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Strategy\\DotsStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:30:12.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SeqDotsStrategy.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\SeqDotsStrategy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Strategy\\SeqDotsStrategy.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\SeqDotsStrategy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Strategy\\SeqDotsStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:22:24.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BoidSimulator.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidSimulator.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoidSimulator.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidSimulator.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoidSimulator.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAqwGQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:18:49.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BoidsContext.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidsContext.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoidsContext.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidsContext.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoidsContext.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAjwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:18:43.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BoidData.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidData.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoidData.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidData.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoidData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:18:18.094Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AbsStrategy.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\AbsStrategy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Strategy\\AbsStrategy.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\AbsStrategy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Strategy\\AbsStrategy.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T02:17:41.865Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BoidCameraController.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidCameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BoidCameraController.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\BoidCameraController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BoidCameraController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAswEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-09T09:47:24.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DefaultStrategy.cs",
+              "DocumentMoniker": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\DefaultStrategy.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Strategy\\DefaultStrategy.cs",
+              "ToolTip": "D:\\work\\BoidsProject\\Assets\\Scripts\\Strategy\\DefaultStrategy.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Strategy\\DefaultStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIgAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T08:44:02.957Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

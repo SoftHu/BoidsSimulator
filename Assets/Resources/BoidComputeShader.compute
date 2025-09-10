@@ -1,0 +1,238 @@
+// SeqDots.compute
+#pragma kernel ResetGridOffsets
+#pragma kernel CalcAllGridOffsets
+#pragma kernel PrefixSumGridOffsets
+#pragma kernel BuildSequenceBoids
+#pragma kernel UpdateBoids
+
+// ------------------- Data -------------------
+struct BoidData
+{
+    int teamIndex;
+    float3 position;
+    float3 velocity;
+    int padding;
+};
+
+struct NeighborResultData
+{
+    float3 accumulatedSameTeamPosition;
+    float3 accumulatedSameTeamVelocity;
+    float3 allTeamStep;
+    int sameTeamCount;
+    int allTeamCount;
+};
+
+StructuredBuffer<BoidData> boids;
+RWStructuredBuffer<BoidData> boidDataNext;
+RWStructuredBuffer<BoidData> boidDataSequence;
+
+RWStructuredBuffer<uint> gridOffsets;
+RWStructuredBuffer<uint> gridOffsetsPrefix;
+RWStructuredBuffer<uint> gridOffsetsAtomic;
+
+StructuredBuffer<float2> teamConfigs;
+
+// ------------------- args -------------------
+uint boidCount;
+uint gridTotalCells;
+float3 halfWorldSize;
+float gridCellSize;
+uint gridMaxX;
+uint gridMaxY;
+uint gridMaxZ;
+float viewRange;
+float viewRangeSqr;
+float avoidanceRangeSqr;
+float deltaTime;
+float matchRate;
+float coherenceRate;
+float avoidanceRate;
+
+// ------------------- ResetGridOffsets -------------------
+[numthreads(128, 1, 1)]
+void ResetGridOffsets(uint id : SV_DispatchThreadID)
+{
+    if (id < gridTotalCells)
+    {
+        gridOffsets[id] = 0;
+        gridOffsetsAtomic[id] = 0;
+    }
+}
+
+// ------------------- CalcAllGridOffsets -------------------
+[numthreads(128, 1, 1)]
+void CalcAllGridOffsets(uint id : SV_DispatchThreadID)
+{
+    if (id >= boidCount)
+        return;
+
+    BoidData b = boids[id];
+
+    int boidx = (int)floor((b.position.x + halfWorldSize.x) / gridCellSize);
+    int boidy = (int)floor((b.position.y + halfWorldSize.y) / gridCellSize);
+    int boidz = (int)floor((b.position.z + halfWorldSize.z) / gridCellSize);
+
+
+    boidx = clamp(boidx, 0, (int)gridMaxX - 1);
+    boidy = clamp(boidy, 0, (int)gridMaxY - 1);
+    boidz = clamp(boidz, 0, (int)gridMaxZ - 1);
+
+    uint cellID = (gridMaxY * gridMaxX * (uint)boidz) + (gridMaxX * (uint)boidy) + (uint)boidx;
+
+    if (cellID < gridTotalCells)
+    {
+        InterlockedAdd(gridOffsets[cellID], 1);
+    }
+}
+
+// ------------------- PrefixSumGridOffsets -------------------
+[numthreads(1, 1, 1)]
+void PrefixSumGridOffsets(uint id : SV_DispatchThreadID)
+{
+    uint running = 0;
+    for (uint i = 0; i < gridTotalCells; i++)
+    {
+        uint count = gridOffsets[i];
+        gridOffsetsPrefix[i] = running;
+        running += count;
+    }
+}
+
+// ------------------- BuildSequenceBoids -------------------
+[numthreads(128, 1, 1)]
+void BuildSequenceBoids(uint id : SV_DispatchThreadID)
+{
+    if (id >= boidCount)
+        return;
+
+    BoidData b = boids[id];
+
+    int boidx = (int)floor((b.position.x + halfWorldSize.x) / gridCellSize);
+    int boidy = (int)floor((b.position.y + halfWorldSize.y) / gridCellSize);
+    int boidz = (int)floor((b.position.z + halfWorldSize.z) / gridCellSize);
+
+
+    boidx = clamp(boidx, 0, (int)gridMaxX - 1);
+    boidy = clamp(boidy, 0, (int)gridMaxY - 1);
+    boidz = clamp(boidz, 0, (int)gridMaxZ - 1);
+
+    uint cellID = (gridMaxY * gridMaxX * (uint)boidz) + (gridMaxX * (uint)boidy) + (uint)boidx;
+
+    if (cellID < gridTotalCells)
+    {
+        uint offset;
+        InterlockedAdd(gridOffsetsAtomic[cellID], 1, offset);
+        
+        uint writeIndex = gridOffsetsPrefix[cellID] + offset;
+        if (writeIndex < boidCount)
+        {
+            boidDataSequence[writeIndex] = b;
+        }
+    }
+}
+
+// ------------------- UpdateBoids -------------------
+[numthreads(128, 1, 1)]
+void UpdateBoids(uint id : SV_DispatchThreadID)
+{
+    if (id >= boidCount)
+        return;
+
+    BoidData boid = boids[id];
+    float3 velocity = boid.velocity;
+    float3 position = boid.position;
+
+    NeighborResultData neighbor;
+    neighbor.accumulatedSameTeamPosition = float3(0, 0, 0);
+    neighbor.accumulatedSameTeamVelocity = float3(0, 0, 0);
+    neighbor.allTeamStep = float3(0, 0, 0);
+    neighbor.sameTeamCount = 0;
+    neighbor.allTeamCount = 0;
+
+    int boidx = (int)floor((position.x + halfWorldSize.x) / gridCellSize);
+    int boidy = (int)floor((position.y + halfWorldSize.y) / gridCellSize);
+    int boidz = (int)floor((position.z + halfWorldSize.z) / gridCellSize);
+ 
+    boidx = clamp(boidx, 0, (int)gridMaxX - 1);
+    boidy = clamp(boidy, 0, (int)gridMaxY - 1);
+    boidz = clamp(boidz, 0, (int)gridMaxZ - 1);
+
+    uint gridCell = (gridMaxY * gridMaxX * (uint)boidz) + (gridMaxX * (uint)boidy) + (uint)boidx;
+    
+    for (int dz = -1; dz <= 1; dz++)
+    {
+        int checkZ = (int)boidz + dz;
+        if (checkZ < 0 || checkZ >= (int)gridMaxZ) continue;
+        
+        for (int dy = -1; dy <= 1; dy++)
+        {
+            int checkY = (int)boidy + dy;
+            if (checkY < 0 || checkY >= (int)gridMaxY) continue;
+            
+            for (int dx = -1; dx <= 1; dx++)
+            {
+                int checkX = (int)boidx + dx;
+                if (checkX < 0 || checkX >= (int)gridMaxX) continue;
+                
+                uint neighborCellID = (gridMaxY * gridMaxX * (uint)checkZ) + (gridMaxX * (uint)checkY) + (uint)checkX;
+                
+                if (neighborCellID < gridTotalCells)
+                {
+                    uint start = gridOffsetsPrefix[neighborCellID];
+                    uint end = (neighborCellID + 1 < gridTotalCells) ? gridOffsetsPrefix[neighborCellID + 1] : boidCount;
+
+                    for (uint index = start; index < end; index++)
+                    {
+                        BoidData other = boidDataSequence[index];
+                        float3 delta = position - other.position;
+                        float distSq = dot(delta, delta);
+
+                        if (distSq < viewRangeSqr)
+                        {
+                            if (distSq > 0 && distSq < avoidanceRangeSqr)
+                            {
+                                float invDist = rsqrt(distSq);
+                                neighbor.allTeamStep += delta * invDist;
+                                neighbor.allTeamCount++;
+                            }
+                            if (boid.teamIndex == other.teamIndex)
+                            {
+                                neighbor.accumulatedSameTeamPosition += other.position;
+                                neighbor.accumulatedSameTeamVelocity += other.velocity;
+                                neighbor.sameTeamCount++;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // KeepInBoundsCube
+    float3 minBound = -halfWorldSize;
+    float3 maxBound = halfWorldSize;
+    position = clamp(position + velocity * deltaTime, minBound, maxBound);
+
+    // velocity 更新
+    velocity += neighbor.allTeamStep * avoidanceRate * deltaTime;
+    if (neighbor.sameTeamCount > 0)
+    {
+        velocity += (neighbor.accumulatedSameTeamVelocity / (float)neighbor.sameTeamCount - velocity) * matchRate * deltaTime;
+        velocity += (neighbor.accumulatedSameTeamPosition / (float)neighbor.sameTeamCount - position) * coherenceRate * deltaTime;
+    }
+
+    float speedSq = dot(velocity, velocity);
+    if (speedSq > 0)
+    {
+        float invLen = rsqrt(speedSq);
+        float3 dir = velocity * invLen;
+        velocity += dir * (teamConfigs[boid.teamIndex].x * deltaTime);
+    }
+    velocity *= 1.0 - 30.0 * teamConfigs[boid.teamIndex].y * deltaTime;
+
+    boid.velocity = velocity;
+    boid.position = position;
+
+    boidDataNext[id] = boid;
+}
